@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T03:49:24.486Z",
+ "updatedAt": "2026-11-29T13:36:19.641Z",
  "players": {
   "#89R88C82Y": {
    "name": "KING ZABELA",
@@ -63,6 +63,136 @@
   }
  },
  "battles": [
+  {
+   "key": "20261129T130251.000Z|#80JRVYRQC|#89R88C82Y",
+   "battleTime": "20261129T130251.000Z",
+   "type": "clanMate",
+   "gameMode": {
+    "id": 72000194,
+    "name": "Draft_Competitive"
+   },
+   "team": {
+    "tag": "#89R88C82Y",
+    "name": "KING ZABELA",
+    "crowns": 0,
+    "kingTowerHitPoints": 4590,
+    "princessTowersHitPoints": [
+     262
+    ],
+    "elixirLeaked": 0.54,
+    "cards": [
+     {
+      "name": "Dart Goblin",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Poison",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Skeleton Barrel",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Wizard",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Prince",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bandit",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "The Log",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Hog Rider",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#80JRVYRQC",
+    "name": "rishling",
+    "crowns": 1,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     216,
+     2728
+    ],
+    "elixirLeaked": 0.38,
+    "cards": [
+     {
+      "name": "Bats",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Fireball",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Skeletons",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Zappies",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Ice Golem",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bowler",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Barbarian Barrel",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Electro Giant",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
   {
    "key": "20261128T213754.000Z|#9CY0VCVJG|#UJ20VUYC8",
    "battleTime": "20261128T213754.000Z",
@@ -107352,15 +107482,15 @@
   }
  ],
  "checked": {
-  "#8GQQ9YC2": "2026-11-29T03:49:21.164Z",
-  "#ULG0PY8UP": "2026-11-29T03:49:21.505Z",
-  "#89R88C82Y": "2026-11-29T03:49:21.831Z",
-  "#9CY0VCVJG": "2026-11-29T03:49:22.200Z",
-  "#9Q0L20PL2": "2026-11-29T03:49:22.548Z",
-  "#UJ20VUYC8": "2026-11-29T03:49:22.886Z",
-  "#80JRVYRQC": "2026-11-29T03:49:23.239Z",
-  "#QL2GJVR02": "2026-11-29T03:49:23.997Z",
-  "#890UCYCGU": "2026-11-29T03:49:24.347Z",
-  "#QQ9CVYG0": "2026-11-29T03:49:23.614Z"
+  "#8GQQ9YC2": "2026-11-29T13:36:16.206Z",
+  "#ULG0PY8UP": "2026-11-29T13:36:16.539Z",
+  "#89R88C82Y": "2026-11-29T13:36:16.856Z",
+  "#9CY0VCVJG": "2026-11-29T13:36:17.196Z",
+  "#9Q0L20PL2": "2026-11-29T13:36:17.518Z",
+  "#UJ20VUYC8": "2026-11-29T13:36:17.839Z",
+  "#80JRVYRQC": "2026-11-29T13:36:18.206Z",
+  "#QL2GJVR02": "2026-11-29T13:36:18.898Z",
+  "#890UCYCGU": "2026-11-29T13:36:19.510Z",
+  "#QQ9CVYG0": "2026-11-29T13:36:18.521Z"
  }
 }

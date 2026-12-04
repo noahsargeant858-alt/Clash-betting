@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T05:19:43.366Z",
+ "updatedAt": "2026-12-04T06:09:38.065Z",
  "players": {
   "#89R88C82Y": {
    "name": "KING ZABELA",
@@ -27,8 +27,8 @@
   },
   "#8GQQ9YC2": {
    "name": "EPIC McMoosh",
-   "trophies": 13440,
-   "bestTrophies": 13441,
+   "trophies": 13412,
+   "bestTrophies": 13442,
    "expLevel": 59
   },
   "#9CY0VCVJG": {
@@ -39,8 +39,8 @@
   },
   "#UJ20VUYC8": {
    "name": "Calooba",
-   "trophies": 12461,
-   "bestTrophies": 12461,
+   "trophies": 12524,
+   "bestTrophies": 12553,
    "expLevel": 54
   },
   "#890UCYCGU": {
@@ -63,6 +63,136 @@
   }
  },
  "battles": [
+  {
+   "key": "20261203T165707.454Z|#89R88C82Y|#UJ20VUYC8",
+   "battleTime": "20261203T165707.454Z",
+   "type": "clanMate",
+   "gameMode": {
+    "id": 72000194,
+    "name": "Draft_Competitive"
+   },
+   "team": {
+    "tag": "#89R88C82Y",
+    "name": "KING ZABELA",
+    "crowns": 0,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     1852
+    ],
+    "elixirLeaked": 1.85,
+    "cards": [
+     {
+      "name": "Goblin Drill",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "The Log",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Hunter",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bowler",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Prince",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Skeleton Barrel",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Phoenix",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Rocket",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#UJ20VUYC8",
+    "name": "Calooba",
+    "crowns": 1,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     2582,
+     2484
+    ],
+    "elixirLeaked": 1.21,
+    "cards": [
+     {
+      "name": "Balloon",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Barbarian Barrel",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Witch",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Rage",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Knight",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Goblins",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Firecracker",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Fireball",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
   {
    "key": "20261130T192450.000Z|#890UCYCGU|#ULG0PY8UP",
    "battleTime": "20261130T192450.000Z",
@@ -110075,15 +110205,15 @@
   }
  ],
  "checked": {
-  "#8GQQ9YC2": "2026-12-03T05:19:40.342Z",
-  "#ULG0PY8UP": "2026-12-03T05:19:40.667Z",
-  "#89R88C82Y": "2026-12-03T05:19:40.997Z",
-  "#9CY0VCVJG": "2026-12-03T05:19:41.302Z",
-  "#9Q0L20PL2": "2026-12-03T05:19:41.616Z",
-  "#UJ20VUYC8": "2026-12-03T05:19:41.926Z",
-  "#80JRVYRQC": "2026-12-03T05:19:42.238Z",
-  "#QL2GJVR02": "2026-12-03T05:19:42.858Z",
-  "#890UCYCGU": "2026-12-03T05:19:43.169Z",
-  "#QQ9CVYG0": "2026-12-03T05:19:42.547Z"
+  "#8GQQ9YC2": "2026-12-04T06:09:35.070Z",
+  "#ULG0PY8UP": "2026-12-04T06:09:35.366Z",
+  "#89R88C82Y": "2026-12-04T06:09:35.669Z",
+  "#9CY0VCVJG": "2026-12-04T06:09:35.973Z",
+  "#9Q0L20PL2": "2026-12-04T06:09:36.291Z",
+  "#UJ20VUYC8": "2026-12-04T06:09:36.609Z",
+  "#80JRVYRQC": "2026-12-04T06:09:36.970Z",
+  "#QL2GJVR02": "2026-12-04T06:09:37.597Z",
+  "#890UCYCGU": "2026-12-04T06:09:37.920Z",
+  "#QQ9CVYG0": "2026-12-04T06:09:37.290Z"
  }
 }

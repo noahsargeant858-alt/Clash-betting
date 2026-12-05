@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T14:32:24.447Z",
+ "updatedAt": "2026-12-05T22:23:51.346Z",
  "players": {
   "#89R88C82Y": {
    "name": "KING ZABELA",
@@ -27,7 +27,7 @@
   },
   "#8GQQ9YC2": {
    "name": "EPIC McMoosh",
-   "trophies": 13350,
+   "trophies": 13381,
    "bestTrophies": 13442,
    "expLevel": 59
   },
@@ -63,6 +63,136 @@
   }
  },
  "battles": [
+  {
+   "key": "20261205T174621.620Z|#80JRVYRQC|#9CY0VCVJG",
+   "battleTime": "20261205T174621.620Z",
+   "type": "clanMate",
+   "gameMode": {
+    "id": 72000194,
+    "name": "Draft_Competitive"
+   },
+   "team": {
+    "tag": "#9CY0VCVJG",
+    "name": "DarkMario008",
+    "crowns": 1,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     3052,
+     514
+    ],
+    "elixirLeaked": 0.31,
+    "cards": [
+     {
+      "name": "Archers",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Skeleton Barrel",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Ghost",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Musketeer",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Delivery",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bandit",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Hogs",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Earthquake",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#80JRVYRQC",
+    "name": "rishling",
+    "crowns": 0,
+    "kingTowerHitPoints": 4172,
+    "princessTowersHitPoints": [
+     2940
+    ],
+    "elixirLeaked": 0,
+    "cards": [
+     {
+      "name": "Princess",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Heal Spirit",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Knight",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Executioner",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Arrows",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Cannon Cart",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Giant",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Poison",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
   {
    "key": "20261203T165707.454Z|#89R88C82Y|#UJ20VUYC8",
    "battleTime": "20261203T165707.454Z",
@@ -110205,15 +110335,15 @@
   }
  ],
  "checked": {
-  "#8GQQ9YC2": "2026-12-05T14:32:20.698Z",
-  "#ULG0PY8UP": "2026-12-05T14:32:21.072Z",
-  "#89R88C82Y": "2026-12-05T14:32:21.480Z",
-  "#9CY0VCVJG": "2026-12-05T14:32:21.907Z",
-  "#9Q0L20PL2": "2026-12-05T14:32:22.351Z",
-  "#UJ20VUYC8": "2026-12-05T14:32:22.725Z",
-  "#80JRVYRQC": "2026-12-05T14:32:23.099Z",
-  "#QL2GJVR02": "2026-12-05T14:32:23.894Z",
-  "#890UCYCGU": "2026-12-05T14:32:24.300Z",
-  "#QQ9CVYG0": "2026-12-05T14:32:23.462Z"
+  "#8GQQ9YC2": "2026-12-05T22:23:47.483Z",
+  "#ULG0PY8UP": "2026-12-05T22:23:47.878Z",
+  "#89R88C82Y": "2026-12-05T22:23:48.249Z",
+  "#9CY0VCVJG": "2026-12-05T22:23:48.642Z",
+  "#9Q0L20PL2": "2026-12-05T22:23:49.039Z",
+  "#UJ20VUYC8": "2026-12-05T22:23:49.410Z",
+  "#80JRVYRQC": "2026-12-05T22:23:50.084Z",
+  "#QL2GJVR02": "2026-12-05T22:23:50.835Z",
+  "#890UCYCGU": "2026-12-05T22:23:51.184Z",
+  "#QQ9CVYG0": "2026-12-05T22:23:50.454Z"
  }
 }

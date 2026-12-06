@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:44:34.499Z",
+ "updatedAt": "2026-12-06T21:58:24.191Z",
  "players": {
   "#89R88C82Y": {
    "name": "KING ZABELA",
@@ -39,7 +39,7 @@
   },
   "#UJ20VUYC8": {
    "name": "Calooba",
-   "trophies": 12530,
+   "trophies": 12533,
    "bestTrophies": 12553,
    "expLevel": 54
   },
@@ -63,6 +63,266 @@
   }
  },
  "battles": [
+  {
+   "key": "20261206T172917.799Z|#9CY0VCVJG|#UJ20VUYC8",
+   "battleTime": "20261206T172917.799Z",
+   "type": "clanMate",
+   "gameMode": {
+    "id": 72000194,
+    "name": "Draft_Competitive"
+   },
+   "team": {
+    "tag": "#9CY0VCVJG",
+    "name": "DarkMario008",
+    "crowns": 1,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     1979,
+     1885
+    ],
+    "elixirLeaked": 0.17,
+    "cards": [
+     {
+      "name": "Giant Snowball",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Lightning",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Furnace",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Battle Ram",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Elixir Collector",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Archers",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Inferno Dragon",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Ghost",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#UJ20VUYC8",
+    "name": "Calooba",
+    "crowns": 0,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     2451
+    ],
+    "elixirLeaked": 1.78,
+    "cards": [
+     {
+      "name": "Barbarian Barrel",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Freeze",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Tesla",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Graveyard",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Mother Witch",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Spear Goblins",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Musketeer",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Ice Golem",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
+  {
+   "key": "20261206T172445.974Z|#9CY0VCVJG|#UJ20VUYC8",
+   "battleTime": "20261206T172445.974Z",
+   "type": "clanMate",
+   "gameMode": {
+    "id": 72000194,
+    "name": "Draft_Competitive"
+   },
+   "team": {
+    "tag": "#9CY0VCVJG",
+    "name": "DarkMario008",
+    "crowns": 1,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     1934,
+     414
+    ],
+    "elixirLeaked": 2.83,
+    "cards": [
+     {
+      "name": "Fire Spirit",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Ghost",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Arrows",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Electro Dragon",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Hog Rider",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Goblin Hut",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Flying Machine",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Fireball",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#UJ20VUYC8",
+    "name": "Calooba",
+    "crowns": 0,
+    "kingTowerHitPoints": 3873,
+    "princessTowersHitPoints": [
+     2364
+    ],
+    "elixirLeaked": 6.48,
+    "cards": [
+     {
+      "name": "Heal Spirit",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Dark Prince",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Tornado",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Baby Dragon",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Golem",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bomb Tower",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Firecracker",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Poison",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
   {
    "key": "20261205T174621.620Z|#80JRVYRQC|#9CY0VCVJG",
    "battleTime": "20261205T174621.620Z",
@@ -110335,15 +110595,15 @@
   }
  ],
  "checked": {
-  "#8GQQ9YC2": "2026-12-06T13:44:30.640Z",
-  "#ULG0PY8UP": "2026-12-06T13:44:31.021Z",
-  "#89R88C82Y": "2026-12-06T13:44:31.422Z",
-  "#9CY0VCVJG": "2026-12-06T13:44:31.782Z",
-  "#9Q0L20PL2": "2026-12-06T13:44:32.140Z",
-  "#UJ20VUYC8": "2026-12-06T13:44:32.507Z",
-  "#80JRVYRQC": "2026-12-06T13:44:32.896Z",
-  "#QL2GJVR02": "2026-12-06T13:44:33.975Z",
-  "#890UCYCGU": "2026-12-06T13:44:34.342Z",
-  "#QQ9CVYG0": "2026-12-06T13:44:33.271Z"
+  "#8GQQ9YC2": "2026-12-06T21:58:20.438Z",
+  "#ULG0PY8UP": "2026-12-06T21:58:20.873Z",
+  "#89R88C82Y": "2026-12-06T21:58:21.276Z",
+  "#9CY0VCVJG": "2026-12-06T21:58:21.649Z",
+  "#9Q0L20PL2": "2026-12-06T21:58:22.036Z",
+  "#UJ20VUYC8": "2026-12-06T21:58:22.411Z",
+  "#80JRVYRQC": "2026-12-06T21:58:22.810Z",
+  "#QL2GJVR02": "2026-12-06T21:58:23.564Z",
+  "#890UCYCGU": "2026-12-06T21:58:23.991Z",
+  "#QQ9CVYG0": "2026-12-06T21:58:23.194Z"
  }
 }

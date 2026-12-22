@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T19:51:59.792Z",
+ "updatedAt": "2026-12-22T02:14:09.433Z",
  "players": {
   "#89R88C82Y": {
    "name": "KING ZABELA",
@@ -27,8 +27,8 @@
   },
   "#8GQQ9YC2": {
    "name": "EPIC McMoosh",
-   "trophies": 13534,
-   "bestTrophies": 13560,
+   "trophies": 13537,
+   "bestTrophies": 13568,
    "expLevel": 59
   },
   "#9CY0VCVJG": {
@@ -39,8 +39,8 @@
   },
   "#UJ20VUYC8": {
    "name": "Calooba",
-   "trophies": 12772,
-   "bestTrophies": 12772,
+   "trophies": 12715,
+   "bestTrophies": 12773,
    "expLevel": 54
   },
   "#890UCYCGU": {
@@ -63,6 +63,263 @@
   }
  },
  "battles": [
+  {
+   "key": "20261221T220404.998Z|#8GQQ9YC2|#RCYL2R2VV",
+   "battleTime": "20261221T220404.998Z",
+   "type": "friendly",
+   "gameMode": {
+    "id": 72000194,
+    "name": "Draft_Competitive"
+   },
+   "team": {
+    "tag": "#8GQQ9YC2",
+    "name": "EPIC McMoosh",
+    "crowns": 1,
+    "kingTowerHitPoints": 4583,
+    "princessTowersHitPoints": null,
+    "elixirLeaked": 1.46,
+    "cards": [
+     {
+      "name": "Hog Rider",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bandit",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Princess",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Royal Recruits",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "The Log",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Baby Dragon",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Goblins",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Earthquake",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#RCYL2R2VV",
+    "name": "nameig123",
+    "crowns": 2,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     2556
+    ],
+    "elixirLeaked": 2.05,
+    "cards": [
+     {
+      "name": "Electro Giant",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Cannon Cart",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Dart Goblin",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Goblin Hut",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Arrows",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Electro Wizard",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Electro Spirit",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Poison",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
+  {
+   "key": "20261221T215936.010Z|#8GQQ9YC2|#RCYL2R2VV",
+   "battleTime": "20261221T215936.010Z",
+   "type": "friendly",
+   "gameMode": {
+    "id": 72000007,
+    "name": "Friendly"
+   },
+   "team": {
+    "tag": "#8GQQ9YC2",
+    "name": "EPIC McMoosh",
+    "crowns": 0,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     2840
+    ],
+    "elixirLeaked": 9.31,
+    "cards": [
+     {
+      "name": "Royal Hogs",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": 1
+     },
+     {
+      "name": "Mini P.E.K.K.A",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Furnace",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": 1
+     },
+     {
+      "name": "Guards",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Ice Spirit",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Cannon",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Fireball",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "The Log",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#RCYL2R2VV",
+    "name": "nameig123",
+    "crowns": 1,
+    "kingTowerHitPoints": 4750,
+    "princessTowersHitPoints": [
+     2534,
+     1350
+    ],
+    "elixirLeaked": 2.6,
+    "cards": [
+     {
+      "name": "Electro Dragon",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": 1
+     },
+     {
+      "name": "Skeleton King",
+      "level": 1,
+      "maxLevel": 6,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Bomber",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Golem",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Tornado",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Tombstone",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Lightning",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Night Witch",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
   {
    "key": "20261220T224922.434Z|#80JRVYRQC|#9Q0L20PL2",
    "battleTime": "20261220T224922.434Z",
@@ -112279,15 +112536,15 @@
   }
  ],
  "checked": {
-  "#8GQQ9YC2": "2026-12-21T19:51:56.009Z",
-  "#ULG0PY8UP": "2026-12-21T19:51:56.407Z",
-  "#89R88C82Y": "2026-12-21T19:51:56.787Z",
-  "#9CY0VCVJG": "2026-12-21T19:51:57.144Z",
-  "#9Q0L20PL2": "2026-12-21T19:51:57.517Z",
-  "#UJ20VUYC8": "2026-12-21T19:51:57.971Z",
-  "#80JRVYRQC": "2026-12-21T19:51:58.379Z",
-  "#QL2GJVR02": "2026-12-21T19:51:59.202Z",
-  "#890UCYCGU": "2026-12-21T19:51:59.611Z",
-  "#QQ9CVYG0": "2026-12-21T19:51:58.749Z"
+  "#8GQQ9YC2": "2026-12-22T02:14:06.068Z",
+  "#ULG0PY8UP": "2026-12-22T02:14:06.444Z",
+  "#89R88C82Y": "2026-12-22T02:14:06.787Z",
+  "#9CY0VCVJG": "2026-12-22T02:14:07.147Z",
+  "#9Q0L20PL2": "2026-12-22T02:14:07.511Z",
+  "#UJ20VUYC8": "2026-12-22T02:14:07.903Z",
+  "#80JRVYRQC": "2026-12-22T02:14:08.233Z",
+  "#QL2GJVR02": "2026-12-22T02:14:08.949Z",
+  "#890UCYCGU": "2026-12-22T02:14:09.296Z",
+  "#QQ9CVYG0": "2026-12-22T02:14:08.555Z"
  }
 }

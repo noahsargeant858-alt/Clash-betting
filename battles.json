@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T13:45:36.896Z",
+ "updatedAt": "2026-12-29T21:23:39.080Z",
  "players": {
   "#89R88C82Y": {
    "name": "KING ZABELA",
@@ -27,7 +27,7 @@
   },
   "#8GQQ9YC2": {
    "name": "EPIC McMoosh",
-   "trophies": 13506,
+   "trophies": 13500,
    "bestTrophies": 13709,
    "expLevel": 59
   },
@@ -39,7 +39,7 @@
   },
   "#UJ20VUYC8": {
    "name": "Calooba",
-   "trophies": 12775,
+   "trophies": 12772,
    "bestTrophies": 12862,
    "expLevel": 54
   },
@@ -63,6 +63,134 @@
   }
  },
  "battles": [
+  {
+   "key": "20261229T161904.355Z|#QL2GJVR02|#VPJYY0UV9",
+   "battleTime": "20261229T161904.355Z",
+   "type": "friendly",
+   "gameMode": {
+    "id": 72000007,
+    "name": "Friendly"
+   },
+   "team": {
+    "tag": "#QL2GJVR02",
+    "name": "Dad",
+    "crowns": 3,
+    "kingTowerHitPoints": 4824,
+    "princessTowersHitPoints": [
+     2126,
+     2893
+    ],
+    "elixirLeaked": 9.14,
+    "cards": [
+     {
+      "name": "Lightning",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Giant Snowball",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Goblins",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Prince",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Zappies",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Tesla",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Giant",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Poison",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     }
+    ]
+   },
+   "opponent": {
+    "tag": "#VPJYY0UV9",
+    "name": "Dilpickle",
+    "crowns": 0,
+    "kingTowerHitPoints": 0,
+    "princessTowersHitPoints": null,
+    "elixirLeaked": 24.14,
+    "cards": [
+     {
+      "name": "Firecracker",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": 1
+     },
+     {
+      "name": "Knight",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": 2
+     },
+     {
+      "name": "Tesla",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": 1
+     },
+     {
+      "name": "Fireball",
+      "level": 9,
+      "maxLevel": 14,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Balloon",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Rage",
+      "level": 6,
+      "maxLevel": 11,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Skeletons",
+      "level": 11,
+      "maxLevel": 16,
+      "evolutionLevel": null
+     },
+     {
+      "name": "Mega Knight",
+      "level": 3,
+      "maxLevel": 8,
+      "evolutionLevel": null
+     }
+    ]
+   }
+  },
   {
    "key": "20261229T031953.311Z|#LUYQVJL0R|#QL2GJVR02",
    "battleTime": "20261229T031953.311Z",
@@ -113434,15 +113562,15 @@
   }
  ],
  "checked": {
-  "#8GQQ9YC2": "2026-12-29T13:45:29.240Z",
-  "#ULG0PY8UP": "2026-12-29T13:45:29.652Z",
-  "#89R88C82Y": "2026-12-29T13:45:30.684Z",
-  "#9CY0VCVJG": "2026-12-29T13:45:31.116Z",
-  "#9Q0L20PL2": "2026-12-29T13:45:31.827Z",
-  "#UJ20VUYC8": "2026-12-29T13:45:32.322Z",
-  "#80JRVYRQC": "2026-12-29T13:45:32.863Z",
-  "#QL2GJVR02": "2026-12-29T13:45:34.149Z",
-  "#890UCYCGU": "2026-12-29T13:45:36.667Z",
-  "#QQ9CVYG0": "2026-12-29T13:45:33.448Z"
+  "#8GQQ9YC2": "2026-12-29T21:23:35.153Z",
+  "#ULG0PY8UP": "2026-12-29T21:23:35.543Z",
+  "#89R88C82Y": "2026-12-29T21:23:36.017Z",
+  "#9CY0VCVJG": "2026-12-29T21:23:36.464Z",
+  "#9Q0L20PL2": "2026-12-29T21:23:36.886Z",
+  "#UJ20VUYC8": "2026-12-29T21:23:37.285Z",
+  "#80JRVYRQC": "2026-12-29T21:23:37.666Z",
+  "#QL2GJVR02": "2026-12-29T21:23:38.507Z",
+  "#890UCYCGU": "2026-12-29T21:23:38.930Z",
+  "#QQ9CVYG0": "2026-12-29T21:23:38.063Z"
  }
 }
